@@ -16,4 +16,22 @@ You can read here a brief description of what each script does.
 
 ...
 
+**nigel1**—**nigel3**: missions with Nigel (Stranger and Freaks)
+
+...
+
+**omega1**—**omega2**: missions with Omega (Far Out and The Final Frontier), where you need to find all the 50 spaceship parts (Stranger and Freaks).
+
+**paparazzo1**—**paparazzo4**: missions with Beverly Felton (Strangers and Freaks)
+
+...
+
+**rampage1**—**rampage5**: rampages with Trevor
+
+...
+
 **re_abandonedcar.c** — **re_yetarian.c**: random events. You can find the list of random events [here](https://www.ign.com/wikis/gta-5/Random_Events).
+
+...
+
+**tonya1**—**tonya5**: missions with Tonya Wiggins (Strangers and Freaks)
