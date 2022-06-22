@@ -16,7 +16,25 @@ You can read here a brief description of what each script does.
 
 ...
 
+**am_rollercoaster**: controls rollercoaster working on Santa Maria beach.
+
+...
+
+**barry1**—**barry4**: missions with Barry (Stranger and Freaks)
+
+...
+
 **cellphone_controller**: determines how mobile phone should work. If turn this script off, player will not be able to use his phone.
+
+...
+
+**dreyfuss1**: mission unlocked after collecting all 50 letter scraps
+
+**drf1**—**drf5**: sessions with Dr. Friedlander
+
+...
+
+**epsilon1**—**epsilon5**: Epsilon Program missions (Stranger and Freaks)
 
 ...
 
