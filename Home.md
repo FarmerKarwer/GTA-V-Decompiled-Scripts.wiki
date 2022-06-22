@@ -34,7 +34,11 @@ You can read here a brief description of what each script does.
 
 ...
 
-**epsilon1**—**epsilon5**: Epsilon Program missions (Stranger and Freaks)
+**epsilon1**—**epsilon8**: Epsilon Program missions (Stranger and Freaks)
+
+...
+
+**josh1**—**josh4**: missions with Josh Bernstein (Stranger and Freaks)
 
 ...
 
