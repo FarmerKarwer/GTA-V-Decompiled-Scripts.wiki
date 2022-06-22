@@ -38,6 +38,10 @@ You can read here a brief description of what each script does.
 
 ...
 
+**extreme1**—**extreme4**: missions with Dom Beasley (Stranger and Freaks)
+
+...
+
 **josh1**—**josh4**: missions with Josh Bernstein (Stranger and Freaks)
 
 ...
@@ -56,7 +60,12 @@ You can read here a brief description of what each script does.
 
 ...
 
+
 **re_abandonedcar.c** — **re_yetarian.c**: random events. You can find the list of random events [here](https://www.ign.com/wikis/gta-5/Random_Events).
+
+...
+
+**rollercoaster**: allows player to ride on a rollercoaster
 
 ...
 
