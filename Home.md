@@ -13,3 +13,7 @@ You can read here a brief description of what each script does.
 ...
 
 **armybase** - controls forbidden zones (Fort Zankudo, Prison, Merryweather base, Golf Club (when it is closed), etc.)
+
+...
+
+**re_abandonedcar.c** — **re_yetarian.c** - all scripts with "re_" prefix are random events. You can find the list of random events [here](https://www.ign.com/wikis/gta-5/Random_Events).
