@@ -12,7 +12,11 @@ You can read here a brief description of what each script does.
 
 ...
 
-**armybase**: controls forbidden zones (Fort Zankudo, Prison, Merryweather base, Golf Club (when it is closed), etc.)
+**am_armybase**: controls forbidden zones (Fort Zankudo, Prison, Merryweather base, Golf Club (when it is closed), etc.)
+
+...
+
+**cellphone_controller**: determines how mobile phone should work. If turn this script off, player will not be able to use his phone.
 
 ...
 
