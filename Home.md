@@ -70,3 +70,7 @@ You can read here a brief description of what each script does.
 ...
 
 **tonya1**—**tonya5**: missions with Tonya Wiggins (Strangers and Freaks)
+
+...
+
+**underwaterpickups**: creates pickups (for example, weapons) underwater
