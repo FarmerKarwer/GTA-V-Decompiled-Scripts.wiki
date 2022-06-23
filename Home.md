@@ -22,10 +22,21 @@ You can read here a brief description of what each script does.
 
 **assassin_bus**—**assassin_multi**: Lester's assassination missions, corresponding to "The Bus Assasination", "The Construction Assasination", "The Vice Assasination" and "The Multi Assasination"
 
-**assassin_rankup": not sure, but, perhaps, it has something to do with stock market profits from Lester's assassination missions
+**assassin_rankup**": not sure what it does. Perhaps, it has something to do with stock market profits from Lester's assassination missions
 
-**assassin_valet": the first Lester's assassination mission, when you need to kill Brett Lowney in a hotel
-...
+**assassin_valet**": the first Lester's assassination mission, when you need to kill Brett Lowney in a hotel
+
+**atm_trigger**: controls automated teller machine (ATM), where player can deposit his money
+
+**audiotest**: N/A
+
+**auto_shop_seating** - has something to do with autoshops, but it is not clear what exactly
+
+**autosave_controller**: controls autosaves
+
+**bailbond1**—**bailbond4**: bailbond missions from Maude (Strangers and Freaks)
+
+**bailbond_launcher**: launches bailbond missions from Maude
 
 **barry1**—**barry4**: missions with Barry (Stranger and Freaks)
 
