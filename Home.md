@@ -92,3 +92,9 @@ You can read here a brief description of what each script does.
 ...
 
 **underwaterpickups**: creates pickups (for example, weapons) underwater
+
+**utvc**: N/A
+
+...
+
+**yoga**: allows to do yoga activity
