@@ -10,6 +10,7 @@ You can read here a brief description of what each script does.
 
 **achievement_controller**: gives the achievements for carrying out certain tasks in the game.
 
+**act_cinema**: controls cinema theatre.
 ...
 
 **am_armybase**: controls forbidden zones (Fort Zankudo, Prison, Merryweather base, Golf Club (when it is closed), etc.)
